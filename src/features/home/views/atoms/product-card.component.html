@@ -1,0 +1,16 @@
+<article class="card">
+  <div class="media">
+    <img [src]="product.thumbnail || product.images?.[0] || ''" [alt]="product.title" />
+  </div>
+  <div class="meta">
+    <div class="meta-row">
+      <h3 class="title">{{ product.title }}</h3>
+      <span class="category">{{ product.category }}</span>
+    </div>
+    <p class="description">{{ product.description }}</p>
+  </div>
+  <div class="footer">
+    <strong class="price">$ {{ product.price.toFixed(2) }}</strong>
+    <span class="stock">Stock {{ product.stock }}</span>
+  </div>
+</article>

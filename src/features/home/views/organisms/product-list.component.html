@@ -1,0 +1,15 @@
+<section class="section">
+  <div class="intro">
+    <p class="eyebrow">Fake Store API / Products</p>
+    <h2 class="title">Products from API</h2>
+    <p class="description">Data produk sudah diambil lewat flow repository, use case, dan controller di src/features/home.</p>
+  </div>
+  <div class="error" *ngIf="isError">
+    <strong>Failed to load products</strong>
+    <p>{{ errorMessage || 'Unknown error' }}</p>
+  </div>
+  <app-product-grid [products]="products" [isLoading]="isLoading" [isFetching]="isFetching"></app-product-grid>
+  <div class="pagination-card" *ngIf="totalPages > 1">
+    <app-product-pagination [currentPage]="currentPage" [totalPages]="totalPages" [totalItems]="totalItems" [isFetching]="isFetching" (onPageChange)="onPageChange.emit($event)"></app-product-pagination>
+  </div>
+</section>

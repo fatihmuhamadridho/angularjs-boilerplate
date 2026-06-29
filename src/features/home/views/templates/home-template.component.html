@@ -1,0 +1,21 @@
+<div class="template">
+  <app-home-header
+    title="Home"
+    subtitle="Product listing shell"
+    userName="Guest User"
+    userRole="Member"
+    avatarLabel="GU"
+  />
+  <main class="content">
+    <app-product-list
+      [products]="products"
+      [isLoading]="isLoading"
+      [isFetching]="isFetching"
+      [isError]="isError"
+      [errorMessage]="errorMessage"
+      [currentPage]="currentPage"
+      [totalPages]="totalPages"
+      [totalItems]="totalItems"
+    />
+  </main>
+</div>

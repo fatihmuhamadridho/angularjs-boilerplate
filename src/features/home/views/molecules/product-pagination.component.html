@@ -1,0 +1,8 @@
+<div class="root">
+  <p>{{ totalItems }} products<span *ngIf="isFetching"> · Updating...</span></p>
+  <div class="controls">
+    <button *ngFor="let page of pages" type="button" [class.active]="page === currentPage" (click)="onPageChange.emit(page)">
+      {{ page }}
+    </button>
+  </div>
+</div>

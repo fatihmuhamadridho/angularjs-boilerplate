@@ -1,0 +1,8 @@
+<div class="root">
+  <ng-container *ngIf="isLoading || isFetching; else ready">
+    <app-product-card-skeleton *ngFor="let _ of skeletons"></app-product-card-skeleton>
+  </ng-container>
+  <ng-template #ready>
+    <app-product-card *ngFor="let product of products" [product]="product"></app-product-card>
+  </ng-template>
+</div>
